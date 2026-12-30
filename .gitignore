@@ -1,0 +1,11 @@
+# Khóa API và cấu hình cá nhân: tuyệt đối không đưa lên GitHub
+.env
+.env.*
+*.key
+secrets.json
+
+# Máy tính và hệ điều hành
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,72 @@
+{
+  "activity_id": "TOAN_L01_ACT01",
+  "lesson_id": "TOAN_L01",
+  "subject_id": "TOAN",
+  "title": "Bài 1. Các số 0 đến 5",
+  "source_reference": {
+    "book": "Toán 1 tập 1 – Kết nối tri thức với cuộc sống",
+    "pages": "8–13",
+    "verified": false,
+    "note": "Câu hỏi do dự án soạn theo dạng bài, không sao chép nội dung sách."
+  },
+  "knowledge": [
+    {"id": "TOAN_K01", "name": "Đếm số lượng đến 5"},
+    {"id": "TOAN_K02", "name": "Nhận biết chữ số 0 đến 5"},
+    {"id": "TOAN_K03", "name": "Ghép số với số lượng"},
+    {"id": "TOAN_K04", "name": "Thứ tự các số 0 đến 5"}
+  ],
+  "mastery_rule": {"window": 5, "min_correct": 4, "min_independent": 4, "retained_after_days": 3},
+  "session": {"max_items": 8},
+  "feedback": {
+    "correct": "Con làm đúng rồi.",
+    "incorrect": "Mình thử lại nhé.",
+    "model_intro": "Đây là cách làm. Mình cùng xem nhé."
+  },
+  "offline_tasks": [
+    "Tìm 5 đồ vật trong nhà, đếm từng cái rồi nói to số lượng."
+  ],
+  "items": [
+    {"item_id":"TOAN_L01_I01","knowledge_id":"TOAN_K01","module":"counting","difficulty":1,
+     "instruction":"Có mấy con cá? Con chạm từng con để đếm nhé.",
+     "visual":{"emoji":"🐟","count":3},"choices":[2,3,4],"answer":3,
+     "hint":"Chạm từng con cá và đếm: một, hai, ba.",
+     "model":"Có 3 con cá. Số 3 đọc là ba."},
+    {"item_id":"TOAN_L01_I02","knowledge_id":"TOAN_K01","module":"counting","difficulty":1,
+     "instruction":"Có mấy ngôi sao?",
+     "visual":{"emoji":"⭐","count":5},"choices":[3,4,5],"answer":5,
+     "hint":"Chạm từng ngôi sao và đếm đến hết.",
+     "model":"Có 5 ngôi sao. Số 5 đọc là năm."},
+    {"item_id":"TOAN_L01_I03","knowledge_id":"TOAN_K01","module":"counting","difficulty":1,
+     "instruction":"Trong hộp có mấy quả bóng?",
+     "visual":{"emoji":"⚽","count":0,"empty_text":"Hộp trống, không có quả bóng nào"},
+     "choices":[0,1,2],"answer":0,
+     "hint":"Hộp này không có quả nào. Không có gì thì là số 0.",
+     "model":"Hộp không có quả nào. Số 0 đọc là không."},
+    {"item_id":"TOAN_L01_I04","knowledge_id":"TOAN_K02","module":"recognition","difficulty":1,
+     "instruction":"Chạm số ba.",
+     "choices":[5,3,1],"answer":3,
+     "hint":"Số ba đứng sau số hai.",
+     "model":"Đây là số 3, đọc là ba."},
+    {"item_id":"TOAN_L01_I05","knowledge_id":"TOAN_K02","module":"recognition","difficulty":1,
+     "instruction":"Chạm số năm.",
+     "choices":[2,4,5],"answer":5,
+     "hint":"Số năm đứng sau số bốn.",
+     "model":"Đây là số 5, đọc là năm."},
+    {"item_id":"TOAN_L01_I06","knowledge_id":"TOAN_K03","module":"matching","difficulty":1,
+     "instruction":"Ghép số với nhóm táo có cùng số lượng.",
+     "numbers":[1,2,4],
+     "groups":[{"emoji":"🍎","count":2},{"emoji":"🍎","count":4},{"emoji":"🍎","count":1}],
+     "hint":"Hãy đếm lại từng quả táo nhé.",
+     "model":"Số 1 ghép với 1 quả, số 2 với 2 quả, số 4 với 4 quả."},
+    {"item_id":"TOAN_L01_I07","knowledge_id":"TOAN_K04","module":"sequencing","difficulty":1,
+     "instruction":"Số nào còn thiếu trong dãy số?",
+     "sequence":[1,2,null,4,5],"choices":[0,3,5],"answer":3,
+     "hint":"Sau số 2 là số nào? Đếm: một, hai, ba.",
+     "model":"Sau số 2 là số 3."},
+    {"item_id":"TOAN_L01_I08","knowledge_id":"TOAN_K04","module":"sequencing","difficulty":1,
+     "instruction":"Số nào đứng ngay sau số 3?",
+     "sequence":[2,3,null],"choices":[2,4,0],"answer":4,
+     "hint":"Đếm: ba, rồi đến bốn.",
+     "model":"Sau số 3 là số 4."}
+  ]
+}
